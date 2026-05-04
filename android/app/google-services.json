@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131889948860",
+    "project_id": "fir-notify-bfcfe",
+    "storage_bucket": "fir-notify-bfcfe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131889948860:android:d3c505b495e8a60dde88b9",
+        "android_client_info": {
+          "package_name": "com.example.firebase_notify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWYU7uY2HGOPs-tuuOT7CAta3Wk0RYEL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
